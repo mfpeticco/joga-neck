@@ -8,13 +8,22 @@
   <mujoco>
     <compiler meshdir="meshes/" strippath="true" discardvisual="false" fusestatic="false" />
   </mujoco>
-  <!-- Torso Mount and the pan (yaw) servo. Attach this link to the G1 torso. -->
+  <!-- Torso Mount, Shield, and the pan (yaw) servo. Attach this link to the G1 torso. -->
   <link name="root">
     <inertial>
-      <origin xyz="2.95014532e-05 -0.0198140197 0.035844683" rpy="0 0 0" />
-      <mass value="0.0819657591" />
-      <inertia ixx="0.000111974559" ixy="3.77632996e-09" ixz="-7.22877928e-08" iyy="0.000139552975" iyz="2.74668659e-05" izz="6.28455251e-05" />
+      <origin xyz="2.40596053e-05 -0.0248451186 0.0356985781" rpy="0 0 0" />
+      <mass value="0.10050497" />
+      <inertia ixx="0.000132916774" ixy="-8.38939782e-09" ixz="-7.26410918e-08" iyy="0.000145538751" iyz="2.84102419e-05" izz="8.78268921e-05" />
     </inertial>
+    <visual name="shield">
+      <origin xyz="-6.9388939e-18 2.5e-05 -1.04083409e-17" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/shield.stl" />
+      </geometry>
+      <material name="shield_material">
+        <color rgba="0.85 0.85 0.83 1" />
+      </material>
+    </visual>
     <visual name="torso_mount">
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
@@ -25,7 +34,7 @@
       </material>
     </visual>
     <visual name="unitree_j288">
-      <origin xyz="-8.73468777e-18 -0.0292 0.0730008717" rpy="-3.14159265 1.57079633 0" />
+      <origin xyz="-1.18694053e-17 -0.0292 0.0730008717" rpy="-3.14159265 1.57079633 0" />
       <geometry>
         <mesh filename="meshes/unitree_j288.stl" />
       </geometry>
@@ -37,9 +46,9 @@
   <!-- Yaw-Pitch Bracket and the tilt (pitch) servo. -->
   <link name="pan_link">
     <inertial>
-      <origin xyz="0.000317925279 -0.0273126016 -0.00700497476" rpy="0 0 0" />
-      <mass value="0.048616688" />
-      <inertia ixx="1.04348281e-05" ixy="8.25951962e-08" ixz="-2.75228003e-07" iyy="9.36816717e-06" iyz="7.81621343e-07" izz="7.13640353e-06" />
+      <origin xyz="0.000340656373 -0.0273636736 -0.0069543293" rpy="0 0 0" />
+      <mass value="0.0485013478" />
+      <inertia ixx="1.0328293e-05" ixy="5.88187989e-08" ixz="-2.51692724e-07" iyy="9.30476738e-06" iyz="7.2874257e-07" izz="7.07165069e-06" />
     </inertial>
     <visual name="unitree_j288_1">
       <origin xyz="0.00800087167 -0.0304995372 -0.00786029089" rpy="1.57079633 2.22044605e-16 3.14159265" />
@@ -51,7 +60,7 @@
       </material>
     </visual>
     <visual name="yaw_pitch_bracket">
-      <origin xyz="-3.46944695e-18 -0.0205 -0.00786" rpy="0 0 -3.14159265" />
+      <origin xyz="-8.67361738e-19 -0.0205 -0.00786" rpy="0 2.22044605e-16 3.14159265" />
       <geometry>
         <mesh filename="meshes/yaw_pitch_bracket.stl" />
       </geometry>
@@ -63,12 +72,12 @@
   <!-- Camera Mount and the OAK-1 W camera. -->
   <link name="tilt_link">
     <inertial>
-      <origin xyz="-0.0147335744 0.00171299941 0.0494547161" rpy="0 0 0" />
-      <mass value="0.0662464404" />
-      <inertia ixx="2.67838533e-05" ixy="-9.6805857e-08" ixz="-7.46336015e-08" iyy="3.07000343e-05" iyz="8.02734125e-07" izz="1.2089159e-05" />
+      <origin xyz="-0.0147595079 0.00174549371 0.050012591" rpy="0 0 0" />
+      <mass value="0.0651968328" />
+      <inertia ixx="2.54946232e-05" ixy="-9.98287898e-08" ixz="-1.33308515e-07" iyy="2.9381404e-05" iyz="8.65775e-07" izz="1.19960636e-05" />
     </inertial>
     <visual name="606_00001_rev3">
-      <origin xyz="-0.014501746 -0.000950000001 0.0562000136" rpy="-1.57079633 5.99520433e-15 -3.14159265" />
+      <origin xyz="-0.014501746 -0.000950000001 0.0562000136" rpy="-1.57079633 7.32747196e-15 -3.14159265" />
       <geometry>
         <mesh filename="meshes/_606_00001_REV3.stl" />
       </geometry>
@@ -77,7 +86,7 @@
       </material>
     </visual>
     <visual name="606_00002_rev3">
-      <origin xyz="-0.0145 -0.001 0.0562000136" rpy="-1.57079633 5.77315973e-15 -3.14159265" />
+      <origin xyz="-0.0145 -0.001 0.0562000136" rpy="-1.57079633 1.33226763e-14 3.14159265" />
       <geometry>
         <mesh filename="meshes/_606_00002_REV3.stl" />
       </geometry>
@@ -86,7 +95,7 @@
       </material>
     </visual>
     <visual name="609_00001_adhesive">
-      <origin xyz="-0.014501746 -0.000950000001 0.0562000136" rpy="-1.57079633 -1.77635684e-15 -3.14159265" />
+      <origin xyz="-0.014501746 -0.000950000001 0.0562000136" rpy="-1.57079633 1.42108547e-14 3.14159265" />
       <geometry>
         <mesh filename="meshes/_609_00001_ADHESIVE.stl" />
       </geometry>
@@ -95,7 +104,7 @@
       </material>
     </visual>
     <visual name="609_00001_lens">
-      <origin xyz="-0.014501746 -0.000950000001 0.0562000136" rpy="-1.57079633 5.99520433e-15 -3.14159265" />
+      <origin xyz="-0.014501746 -0.000950000001 0.0562000136" rpy="-1.57079633 1.19904087e-14 3.14159265" />
       <geometry>
         <mesh filename="meshes/_609_00001_LENS.stl" />
       </geometry>
@@ -104,7 +113,7 @@
       </material>
     </visual>
     <visual name="camera_mount">
-      <origin xyz="-0.0145 -6.9388939e-17 0.017" rpy="-1.79023463e-15 -5.77315973e-15 6.605827e-15" />
+      <origin xyz="-0.0145 4.30211422e-16 0.017" rpy="-2.21211938e-14 -1.46549439e-14 -6.59194921e-15" />
       <geometry>
         <mesh filename="meshes/camera_mount.stl" />
       </geometry>
@@ -117,7 +126,7 @@
   <joint name="revolute_1" type="revolute">
     <parent link="root" />
     <child link="pan_link" />
-    <origin xyz="1.93795258e-16 -0.0367 0.0798008717" rpy="0 0 0" />
+    <origin xyz="1.90660541e-16 -0.0367 0.0798008717" rpy="0 0 0" />
     <axis xyz="-6.80836813e-17 1.01794942e-16 1" />
     <limit lower="-1.5708" upper="1.5708" effort="1.5" velocity="33.3" />
   </joint>
@@ -126,7 +135,7 @@
     <parent link="pan_link" />
     <child link="tilt_link" />
     <origin xyz="0.0148008717 -0.0304995372 -0.000360290892" rpy="0 0 0" />
-    <axis xyz="1 -6.66133815e-15 1.39357542e-14" />
+    <axis xyz="1 -7.02216063e-15 1.39761501e-14" />
     <limit lower="-0.3491" upper="1.5708" effort="1.5" velocity="33.3" />
   </joint>
   <!-- Camera optical frame on the OAK-1 W (same convention as the Dynamixel model). -->
@@ -140,6 +149,6 @@
   <joint name="camera_joint" type="fixed">
     <parent link="tilt_link" />
     <child link="camera_frame" />
-    <origin xyz="-0.0144645965 -0.00882879888 0.0487449062" rpy="-1.56064209e-05 2.29266092e-05 -1.57096996" />
+    <origin xyz="-0.014454773 -0.00885421524 0.0487676203" rpy="-4.5721252e-05 0.000143180969 -1.57075999" />
   </joint>
 </robot>

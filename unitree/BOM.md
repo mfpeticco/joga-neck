@@ -22,6 +22,7 @@ The J288s run directly on the G1's 24 V port, so this version needs no converter
 | Qty | Part | File |
 |---:|---|---|
 | 1 | Torso Mount | [`torso_mount.stl`](stl/torso_mount.stl) |
+| 1 | Shield | [`shield.stl`](stl/shield.stl) |
 | 1 | Yaw-Pitch Bracket | [`yaw_pitch_bracket.stl`](stl/yaw_pitch_bracket.stl) |
 | 1 | Camera Mount | [`camera_mount.stl`](stl/camera_mount.stl) |
 
@@ -29,5 +30,5 @@ The J288s run directly on the G1's 24 V port, so this version needs no converter
 
 | Qty | Fastener | Where |
 |---:|---|---|
-| As needed | Screws included with the servos | Servos and horns to the printed parts |
+| 1 kit | [Stainless screw assortment with washers](https://www.amazon.com/dp/B0F3D28YZY) | Servos and horns to the printed parts. The Unitree servos do not come with screws. |
 | 2 | M4 × 10 mm | OAK-1 W to the Camera Mount |

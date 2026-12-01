@@ -15,27 +15,31 @@ The [STLs](stl/) are already in print orientation. Start from the Bambu Studio *
 
 ## 2. Build
 
-The arrow shows how each new part goes in. New printed parts are orange. Use the screws included with the servos.
+The arrow shows how each new part goes in. New printed parts are orange. The Unitree servos do not come with screws, so use the screws from the [assortment](https://www.amazon.com/dp/B0F3D28YZY) in the parts list.
 
-**1. Yaw servo into the Torso Mount.** Slide the servo in from the front, output facing up.
+**1. Shield onto the Torso Mount.** Slide the Shield onto the front of the Torso Mount.
 
-<p align="center"><img src="images/assembly/step1_yaw_servo.png" width="60%" alt="Step 1"/></p>
+<p align="center"><img src="images/assembly/step1_shield.png" width="60%" alt="Step 1"/></p>
 
-**2. Pitch servo into the Yaw-Pitch Bracket.** Slide the second servo in from the front, output facing sideways.
+**2. Yaw servo into the Torso Mount.** Slide the servo in from the front, output facing up.
 
-<p align="center"><img src="images/assembly/step2_pitch_servo.png" width="60%" alt="Step 2"/></p>
+<p align="center"><img src="images/assembly/step2_yaw_servo.png" width="60%" alt="Step 2"/></p>
 
-**3. Bracket onto the yaw servo.** Slide the bracket onto the yaw servo from the front and screw it to the horn.
+**3. Pitch servo into the Yaw-Pitch Bracket.** Slide the second servo in from the front, output facing sideways.
 
-<p align="center"><img src="images/assembly/step3_yaw_bracket.png" width="60%" alt="Step 3"/></p>
+<p align="center"><img src="images/assembly/step3_pitch_servo.png" width="60%" alt="Step 3"/></p>
 
-**4. Camera Mount onto the pitch servo.** Lower the Camera Mount onto the pitch servo and screw it to the horn.
+**4. Bracket onto the yaw servo.** Slide the bracket onto the yaw servo from the front and screw it to the horn.
 
-<p align="center"><img src="images/assembly/step4_camera_mount.png" width="60%" alt="Step 4"/></p>
+<p align="center"><img src="images/assembly/step4_yaw_bracket.png" width="60%" alt="Step 4"/></p>
 
-**5. Camera into the Camera Mount.** Lower the OAK-1 W in, lens forward, and fix it with 2× M4 × 10 mm from the back.
+**5. Camera Mount onto the pitch servo.** Lower the Camera Mount onto the pitch servo and screw it to the horn.
 
-<p align="center"><img src="images/assembly/step5_camera.png" width="60%" alt="Step 5"/></p>
+<p align="center"><img src="images/assembly/step5_camera_mount.png" width="60%" alt="Step 5"/></p>
+
+**6. Camera into the Camera Mount.** Lower the OAK-1 W in, lens forward, and fix it with 2× M4 × 10 mm from the back.
+
+<p align="center"><img src="images/assembly/step6_camera.png" width="60%" alt="Step 6"/></p>
 
 ## 3. Mount on the G1
 
