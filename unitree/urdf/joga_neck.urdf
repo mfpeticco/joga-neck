@@ -39,28 +39,28 @@
         <mesh filename="meshes/unitree_j288.stl" />
       </geometry>
       <material name="unitree_j288_material">
-        <color rgba="0.6471 0.6471 0.6471 1" />
+        <color rgba="0.7686 0.8863 0.9529 1" />
       </material>
     </visual>
   </link>
   <!-- Yaw-Pitch Bracket and the tilt (pitch) servo. -->
   <link name="pan_link">
     <inertial>
-      <origin xyz="0.000340656373 -0.0273636736 -0.0069543293" rpy="0 0 0" />
-      <mass value="0.0485013478" />
-      <inertia ixx="1.0328293e-05" ixy="5.88187989e-08" ixz="-2.51692724e-07" iyy="9.30476738e-06" iyz="7.2874257e-07" izz="7.07165069e-06" />
+      <origin xyz="0.000322432086 -0.0274085639 -0.00690952129" rpy="0 0 0" />
+      <mass value="0.0483997572" />
+      <inertia ixx="1.02346948e-05" ixy="7.77662004e-08" ixz="-2.70561754e-07" iyy="9.25041462e-06" iyz="6.82264079e-07" izz="7.01675708e-06" />
     </inertial>
     <visual name="unitree_j288_1">
-      <origin xyz="0.00800087167 -0.0304995372 -0.00786029089" rpy="1.57079633 2.22044605e-16 3.14159265" />
+      <origin xyz="0.00800087167 -0.0304995372 -0.00786029089" rpy="1.57079633 0 3.14159265" />
       <geometry>
         <mesh filename="meshes/unitree_j288.stl" />
       </geometry>
       <material name="unitree_j288_1_material">
-        <color rgba="0.6471 0.6471 0.6471 1" />
+        <color rgba="0.7686 0.8863 0.9529 1" />
       </material>
     </visual>
     <visual name="yaw_pitch_bracket">
-      <origin xyz="-8.67361738e-19 -0.0205 -0.00786" rpy="0 2.22044605e-16 3.14159265" />
+      <origin xyz="9.54097912e-18 -0.0205 -0.00786" rpy="0 0 3.14159265" />
       <geometry>
         <mesh filename="meshes/yaw_pitch_bracket.stl" />
       </geometry>
@@ -77,7 +77,7 @@
       <inertia ixx="2.54946232e-05" ixy="-9.98287898e-08" ixz="-1.33308515e-07" iyy="2.9381404e-05" iyz="8.65775e-07" izz="1.19960636e-05" />
     </inertial>
     <visual name="606_00001_rev3">
-      <origin xyz="-0.014501746 -0.000950000001 0.0562000136" rpy="-1.57079633 7.32747196e-15 -3.14159265" />
+      <origin xyz="-0.014501746 -0.000950000001 0.0562000136" rpy="-1.57079633 7.54951657e-15 -3.14159265" />
       <geometry>
         <mesh filename="meshes/_606_00001_REV3.stl" />
       </geometry>
@@ -95,7 +95,7 @@
       </material>
     </visual>
     <visual name="609_00001_adhesive">
-      <origin xyz="-0.014501746 -0.000950000001 0.0562000136" rpy="-1.57079633 1.42108547e-14 3.14159265" />
+      <origin xyz="-0.014501746 -0.000950000001 0.0562000136" rpy="-1.57079633 1.39888101e-14 3.14159265" />
       <geometry>
         <mesh filename="meshes/_609_00001_ADHESIVE.stl" />
       </geometry>
@@ -113,7 +113,7 @@
       </material>
     </visual>
     <visual name="camera_mount">
-      <origin xyz="-0.0145 4.30211422e-16 0.017" rpy="-2.21211938e-14 -1.46549439e-14 -6.59194921e-15" />
+      <origin xyz="-0.0145 4.51028104e-16 0.017" rpy="-2.23154828e-14 -1.46549439e-14 -6.70297151e-15" />
       <geometry>
         <mesh filename="meshes/camera_mount.stl" />
       </geometry>
@@ -135,7 +135,7 @@
     <parent link="pan_link" />
     <child link="tilt_link" />
     <origin xyz="0.0148008717 -0.0304995372 -0.000360290892" rpy="0 0 0" />
-    <axis xyz="1 -7.02216063e-15 1.39761501e-14" />
+    <axis xyz="1 -7.04991621e-15 1.39159744e-14" />
     <limit lower="-0.3491" upper="1.5708" effort="1.5" velocity="33.3" />
   </joint>
   <!-- Camera optical frame on the OAK-1 W (same convention as the Dynamixel model). -->
@@ -149,6 +149,6 @@
   <joint name="camera_joint" type="fixed">
     <parent link="tilt_link" />
     <child link="camera_frame" />
-    <origin xyz="-0.014454773 -0.00885421524 0.0487676203" rpy="-4.5721252e-05 0.000143180969 -1.57075999" />
+    <origin xyz="-0.014471296 -0.0088309579 0.048764178" rpy="-0.000419196079 -0.000372620708 -1.57150481" />
   </joint>
 </robot>
