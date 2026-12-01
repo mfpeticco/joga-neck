@@ -17,7 +17,7 @@ The [STLs](stl/) are already in print orientation. Start from the Bambu Studio *
 
 The arrow shows how each new part goes in. New printed parts are orange. The Unitree servos do not come with screws, so use the screws from the [assortment](https://www.amazon.com/dp/B0F3D28YZY) in the parts list.
 
-**1. Shield onto the Torso Mount.** Slide the Shield onto the front of the Torso Mount.
+**1. Shield onto the Torso Mount.** Slide the Shield onto the front of the Torso Mount and fix it with a long enough screw from the assortment.
 
 <p align="center"><img src="images/assembly/step1_shield.png" width="60%" alt="Step 1"/></p>
 

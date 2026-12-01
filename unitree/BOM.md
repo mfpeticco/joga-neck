@@ -30,5 +30,5 @@ The J288s run directly on the G1's 24 V port, so this version needs no converter
 
 | Qty | Fastener | Where |
 |---:|---|---|
-| 1 kit | [Stainless screw assortment with washers](https://www.amazon.com/dp/B0F3D28YZY) | Servos and horns to the printed parts. The Unitree servos do not come with screws. |
+| 1 kit | [Stainless screw assortment with washers](https://www.amazon.com/dp/B0F3D28YZY) | Servos and horns to the printed parts, and the Shield to the Torso Mount. The Unitree servos do not come with screws. |
 | 2 | M4 × 10 mm | OAK-1 W to the Camera Mount |
